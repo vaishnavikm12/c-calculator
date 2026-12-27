@@ -1,2 +1,16 @@
-# simple-calculator-using-c-
-This project report presents the development of a Simple Calculator using C programming language. The calculator performs basic arithmetic operation, including addition, subtraction, multiplication, division.   Implemented using standard C functions, the program takes user input, processes the operations, and displays the results accordingly.
+# Four-function calculator in C
+
+The program reads an operator and two numbers, then prints the result to two decimal places. It supports addition, subtraction, multiplication and division.
+
+[Open the project report](SIMPLE%20CALCULATOR.docx) · DOCX
+
+## Compile and run
+
+The [source](code) has no file extension, so specify C explicitly with GCC.
+
+```sh
+gcc -x c code -o calculator
+./calculator
+```
+
+Enter `/` followed by `9 4` to get `Result: 2.25`.
